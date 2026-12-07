@@ -100,7 +100,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ugw6g")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"duck",
 "speed": 15.0
 }, {
@@ -125,7 +125,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_3d71t")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"jump",
 "speed": 50.0
 }, {
@@ -148,9 +148,9 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ykaui")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"run",
-"speed": 20.0
+"speed": 10.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xnc5f"]
@@ -167,7 +167,7 @@ script = ExtResource("1_5pfin")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=939844480]
 position = Vector2(0.111111134, 0.3333333)
 sprite_frames = SubResource("SpriteFrames_m5v8s")
-animation = &"idle"
+animation = &"duck"
 autoplay = "idle"
 
 [node name="runcol" type="CollisionShape2D" parent="." unique_id=309263957]
