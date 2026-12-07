@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cko21jya5ml45"]
+
+[ext_resource type="Texture2D" uid="uid://rnvl3tr08pod" path="res://assets/Jungle Asset Pack/parallax background/plx-1.png" id="1_xpwal"]
+[ext_resource type="Texture2D" uid="uid://do5ungxtjnifl" path="res://assets/Jungle Asset Pack/parallax background/plx-2.png" id="2_dr1ox"]
+[ext_resource type="Texture2D" uid="uid://4e8x4s8jdfc3" path="res://assets/Jungle Asset Pack/parallax background/plx-3.png" id="3_wua0t"]
+[ext_resource type="Texture2D" uid="uid://saxrlatx0gba" path="res://assets/Jungle Asset Pack/parallax background/plx-4.png" id="4_tpy8u"]
+[ext_resource type="Texture2D" uid="uid://beyt6nav2uuc4" path="res://assets/Jungle Asset Pack/parallax background/plx-5.png" id="5_hehlj"]
+
+[node name="Background" type="ParallaxBackground" unique_id=1464703009]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1651243808]
+modulate = Color(0.2784314, 1, 0.7921569, 1)
+position = Vector2(574.5, 325)
+scale = Vector2(2.9973958, 3)
+texture = ExtResource("1_xpwal")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=1211827196]
+motion_scale = Vector2(0.5, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=453431221]
+position = Vector2(-1, 0)
+scale = Vector2(3, 3.0092592)
+texture = ExtResource("2_dr1ox")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=1765730369]
+motion_scale = Vector2(0.6, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=1392274212]
+position = Vector2(-1, 0)
+scale = Vector2(3, 3.0092592)
+texture = ExtResource("3_wua0t")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=1136071215]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=372501419]
+position = Vector2(-1, 0)
+scale = Vector2(3, 3.0092592)
+texture = ExtResource("4_tpy8u")
+centered = false
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=136516433]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4" unique_id=997799406]
+position = Vector2(-1, 0)
+scale = Vector2(3, 3.0092592)
+texture = ExtResource("5_hehlj")
+centered = false
