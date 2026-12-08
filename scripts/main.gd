@@ -11,6 +11,7 @@ var obstacles : Array
 
 const DINO_START_POS := Vector2i(150, 485)
 const CAM_START_POS := Vector2i(576, 324)
+const GROUND_Y := 600
 
 var score : float = 0
 var speed : float
@@ -48,7 +49,7 @@ func generate_obs():
 		var sprite = obs.get_node("Sprite2D")
 		var obs_height = sprite.texture.get_height()
 		var obs_x = $Camera2D.position.x + 700
-		var obs_y = screen_size.y - ground_height - obs_height * sprite.scale.y * obs.scale.y/2 
+		var obs_y = GROUND_Y - obs_height * sprite.scale.y * obs.scale.y / 2
 		obs.position = Vector2(obs_x, obs_y)
 		last_obs = obs
 		add_child(obs)
