@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dms7apb8mg7dl"]
+
+[ext_resource type="FontFile" uid="uid://bffkpg7xj748j" path="res://assets/free-swamp-game-tileset-pixel-art/fonts copy/flappyfont.TTF" id="1_xp8f4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wlb43"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=600269950]
+
+[node name="Label" type="Label" parent="." unique_id=508956361]
+offset_left = 14.000008
+offset_top = 3.0000076
+offset_right = 70.00001
+offset_bottom = 26.000008
+scale = Vector2(3, 3)
+theme_override_fonts/font = ExtResource("1_xp8f4")
+theme_override_font_sizes/font_size = 50
+text = "SCORE:"
+label_settings = SubResource("LabelSettings_wlb43")
+uppercase = true

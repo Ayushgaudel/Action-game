@@ -3,16 +3,16 @@
 [ext_resource type="Texture2D" uid="uid://3771dni71x5u" path="res://assets/free-swamp-game-tileset-pixel-art/2 Background/Layers/ground.png" id="1_vtjbo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wlb43"]
-size = Vector2(3000, 376)
+size = Vector2(4016, 424)
 
 [node name="ground" type="StaticBody2D" unique_id=642029616]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=828819033]
 position = Vector2(5, 569)
-scale = Vector2(5.9444447, 2.2797618)
+scale = Vector2(7.958332, 2.5654762)
 texture = ExtResource("1_vtjbo")
 centered = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1463559550]
-position = Vector2(1500, 764)
+position = Vector2(2008, 788)
 shape = SubResource("RectangleShape2D_wlb43")

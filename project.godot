@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Action game"
-run/main_scene="uid://cko21jya5ml45"
+run/main_scene="uid://dhe2ny1r0ly4p"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

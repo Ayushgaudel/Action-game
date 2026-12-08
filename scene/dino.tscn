@@ -153,9 +153,6 @@ animations = [{
 "speed": 10.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_xnc5f"]
-size = Vector2(6.666667, 15.444445)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1nhlr"]
 size = Vector2(6.5555553, 12.416666)
 
@@ -169,10 +166,6 @@ position = Vector2(0.111111134, 0.3333333)
 sprite_frames = SubResource("SpriteFrames_m5v8s")
 animation = &"duck"
 autoplay = "idle"
-
-[node name="runcol" type="CollisionShape2D" parent="." unique_id=309263957]
-position = Vector2(-0.33333355, 0.27777746)
-shape = SubResource("RectangleShape2D_xnc5f")
 
 [node name="duckcol" type="CollisionShape2D" parent="." unique_id=888265874]
 position = Vector2(-0.38888904, 1.7916671)

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dnd0mlqsyyjpa"]
+
+[ext_resource type="Texture2D" uid="uid://c00t6jhoy8mgl" path="res://assets/free-swamp-game-tileset-pixel-art/3 Objects/Stones/2.png" id="1_jn1w4"]
+
+[node name="stone" type="Area2D" unique_id=2118586467]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1326039127]
+
+[node name="2" type="Sprite2D" parent="." unique_id=2106762499]
+position = Vector2(180, -151)
+scale = Vector2(5, 5)
+texture = ExtResource("1_jn1w4")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1940238291]
+position = Vector2(180, -151)
+scale = Vector2(5, 5)
+polygon = PackedVector2Array(13.5, -28.5, -13.5, -28.5, -18.6, -19.5, -20.5, -19.5, -20.5, 10.799999, -22.5, 13.5, -23.5, 13.5, -23.5, 28.5, 23.5, 28.5, 23.5, 13.400002, 20.5, 9.5, 20.5, -18.1, 17.5, -23.1, 17.5, -25.5)
