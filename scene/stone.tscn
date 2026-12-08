@@ -3,10 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://c00t6jhoy8mgl" path="res://assets/free-swamp-game-tileset-pixel-art/3 Objects/Stones/2.png" id="1_jn1w4"]
 
 [node name="stone" type="Area2D" unique_id=2118586467]
+scale = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1326039127]
-
-[node name="2" type="Sprite2D" parent="." unique_id=2106762499]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2106762499]
 position = Vector2(180, -151)
 scale = Vector2(5, 5)
 texture = ExtResource("1_jn1w4")

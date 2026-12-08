@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
-const GRAVITY : int = 1000
-const JUMP_SPEED : int = -800    
+const GRAVITY : int = 4200
+const JUMP_SPEED : int = -1900    
 
 func _physics_process(delta):
 	

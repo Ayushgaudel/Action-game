@@ -4,10 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://cko21jya5ml45" path="res://scene/background.tscn" id="1_wp4xf"]
 [ext_resource type="PackedScene" uid="uid://btcif65jidbcl" path="res://scene/ground.tscn" id="2_brvut"]
 [ext_resource type="PackedScene" uid="uid://cgq75jghsrbm2" path="res://scene/dino.tscn" id="3_0ha60"]
-[ext_resource type="PackedScene" uid="uid://kqybds3blqhj" path="res://scene/tree.tscn" id="5_of57s"]
-[ext_resource type="PackedScene" uid="uid://dnd0mlqsyyjpa" path="res://scene/stone.tscn" id="6_b5f6u"]
-[ext_resource type="PackedScene" uid="uid://c7l5pffduagq2" path="res://scene/area_2d.tscn" id="7_tqoya"]
-[ext_resource type="PackedScene" uid="uid://bp8ceoh168j3l" path="res://scene/bush.tscn" id="8_k65ib"]
 [ext_resource type="PackedScene" uid="uid://dms7apb8mg7dl" path="res://scene/canvas_layer.tscn" id="9_b5f6u"]
 
 [node name="main" type="Node" unique_id=2074850902]
@@ -21,19 +17,7 @@ position = Vector2(120, 324)
 [node name="ground" parent="." unique_id=642029616 instance=ExtResource("2_brvut")]
 position = Vector2(-1, 33)
 
-[node name="tree" parent="." unique_id=617060022 instance=ExtResource("5_of57s")]
-position = Vector2(2456, -42)
-
-[node name="stone" parent="." unique_id=2118586467 instance=ExtResource("6_b5f6u")]
-position = Vector2(3673, 609)
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=567022525]
 position = Vector2(605, 339)
-
-[node name="Area2D" parent="." unique_id=1393306731 instance=ExtResource("7_tqoya")]
-position = Vector2(2589, 355)
-
-[node name="bush" parent="." unique_id=402888261 instance=ExtResource("8_k65ib")]
-position = Vector2(2350, 541)
 
 [node name="CanvasLayer" parent="." unique_id=600269950 instance=ExtResource("9_b5f6u")]

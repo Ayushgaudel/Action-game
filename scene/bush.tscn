@@ -4,9 +4,7 @@
 
 [node name="bush" type="Area2D" unique_id=402888261]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=299748496]
-
-[node name="6" type="Sprite2D" parent="." unique_id=422532197]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=422532197]
 position = Vector2(18, 9)
 scale = Vector2(4, 4)
 texture = ExtResource("1_qxmu4")
